@@ -1,0 +1,101 @@
+source_key,source_type,title,year,url
+10.1145/3546068,public report/reference,A Systematic Analysis of the Capital One Data Breach: Critical Lessons Learned,2022,https://doi.org/10.1145/3546068
+CVE-2018-15664,CVE/NVD,CVE-2018-15664,2018,https://nvd.nist.gov/vuln/detail/CVE-2018-15664
+CVE-2018-6693,CVE/NVD,CVE-2018-6693,2018,https://nvd.nist.gov/vuln/detail/CVE-2018-6693
+CVE-2019-18670,CVE/NVD,CVE-2019-18670,2019,https://nvd.nist.gov/vuln/detail/CVE-2019-18670
+CVE-2019-2234,CVE/NVD,CVE-2019-2234,2019,https://nvd.nist.gov/vuln/detail/CVE-2019-2234
+CVE-2020-0114,CVE/NVD,CVE-2020-0114,2020,https://nvd.nist.gov/vuln/detail/CVE-2020-0114
+CVE-2020-14418,CVE/NVD,CVE-2020-14418,2020,https://nvd.nist.gov/vuln/detail/CVE-2020-14418
+CVE-2020-15702,CVE/NVD,CVE-2020-15702,2020,https://nvd.nist.gov/vuln/detail/CVE-2020-15702
+CVE-2021-23892,CVE/NVD,CVE-2021-23892,2021,https://nvd.nist.gov/vuln/detail/CVE-2021-23892
+CVE-2021-30116,CVE/NVD,CVE-2021-30116,2021,https://nvd.nist.gov/vuln/detail/CVE-2021-30116
+CVE-2021-39867,CVE/NVD,CVE-2021-39867,2021,https://nvd.nist.gov/vuln/detail/CVE-2021-39867
+CVE-2021-39894,CVE/NVD,CVE-2021-39894,2021,https://nvd.nist.gov/vuln/detail/CVE-2021-39894
+CVE-2021-4229,CVE/NVD,CVE-2021-4229,2021,https://nvd.nist.gov/vuln/detail/CVE-2021-4229
+CVE-2021-42574,CVE/NVD,CVE-2021-42574,2021,https://nvd.nist.gov/vuln/detail/CVE-2021-42574
+CVE-2021-42694,CVE/NVD,CVE-2021-42694,2021,https://nvd.nist.gov/vuln/detail/CVE-2021-42694
+CVE-2021-44228,CVE/NVD,CVE-2021-44228,2021,https://nvd.nist.gov/vuln/detail/CVE-2021-44228
+CVE-2022-22286,CVE/NVD,CVE-2022-22286,2022,https://nvd.nist.gov/vuln/detail/CVE-2022-22286
+CVE-2022-23434,CVE/NVD,CVE-2022-23434,2022,https://nvd.nist.gov/vuln/detail/CVE-2022-23434
+CVE-2022-31466,CVE/NVD,CVE-2022-31466,2022,https://nvd.nist.gov/vuln/detail/CVE-2022-31466
+CVE-2022-3590,CVE/NVD,CVE-2022-3590,2022,https://nvd.nist.gov/vuln/detail/CVE-2022-3590
+CVE-2023-24905,CVE/NVD,CVE-2023-24905,2023,https://nvd.nist.gov/vuln/detail/CVE-2023-24905
+CVE-2023-32156,CVE/NVD,CVE-2023-32156,2023,https://nvd.nist.gov/vuln/detail/CVE-2023-32156
+CVE-2023-32369,CVE/NVD,CVE-2023-32369,2023,https://nvd.nist.gov/vuln/detail/CVE-2023-32369
+CVE-2023-4966,CVE/NVD,CVE-2023-4966,2023,https://nvd.nist.gov/vuln/detail/CVE-2023-4966
+CVE-2024-23897,CVE/NVD,CVE-2024-23897,2024,https://nvd.nist.gov/vuln/detail/CVE-2024-23897
+CVE-2024-3094,CVE/NVD,CVE-2024-3094,2024,https://nvd.nist.gov/vuln/detail/CVE-2024-3094
+CVE-2024-50379,CVE/NVD,CVE-2024-50379,2024,https://nvd.nist.gov/vuln/detail/CVE-2024-50379
+CVE-2025-30066,CVE/NVD,CVE-2025-30066,2025,https://nvd.nist.gov/vuln/detail/CVE-2025-30066
+CVE-2025-30154,CVE/NVD,CVE-2025-30154,2025,https://nvd.nist.gov/vuln/detail/CVE-2025-30154
+CVE-2025-54313,CVE/NVD,CVE-2025-54313,2025,https://nvd.nist.gov/vuln/detail/CVE-2025-54313
+bsw2021trojansource,public report/reference,Trojan Source: Invisible Vulnerabilities,2023,https://www.usenix.org/conference/usenixsecurity23/presentation/boucher
+checkmarx2019camera,public report/reference,How Attackers Could Hijack Your Android Camera to Spy on You,2019,https://checkmarx.com/blog/how-attackers-could-hijack-your-android-camera/
+circleci2023,public report/reference,"Incident Report for January 4, 2023 Security Incident",2023,https://circleci.com/blog/jan-4-2023-incident-report/
+cisa_aa20352a,public report/reference,"Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations",2020,https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a
+codecov2021,public report/reference,Security Disclosure: Bash Uploader Compromise,2021,https://about.codecov.io/security-update/
+crowdstrike_sunspot,public report/reference,SUNSPOT Malware: A Technical Analysis,2021,https://www.crowdstrike.com/en-us/blog/sunspot-malware-technical-analysis/
+diehl2017wordpress,public report/reference,WordPress Core: Unauthenticated Blind SSRF in Pingback via DNS Rebinding (CVE-2022-3590),2022,https://www.sonarsource.com/blog/wordpress-core-unauthenticated-blind-ssrf/
+doj2019capitalone_arrest,public report/reference,Seattle Tech Worker Arrested for Data Theft Involving Large Financial Services Company,2019,https://www.justice.gov/usao-wdwa/pr/seattle-tech-worker-arrested-data-theft-involving-large-financial-services-company
+frichette2022appsync,public report/reference,A Confused Deputy Vulnerability in AWS AppSync,2022,https://securitylabs.datadoghq.com/articles/appsync-vulnerability-disclosure/
+ledger2023connectkit,public report/reference,A Message from Ledger Chairman and CEO Regarding the Ledger Connect Kit Exploit,2023,https://www.ledger.com/blog/a-letter-from-ledger-chairman-ceo-pascal-gauthier-regarding-ledger-connect-kit-exploit
+mandiant20233cx,public report/reference,3CX Software Supply Chain Compromise Initiated by a Prior Software Supply Chain Compromise,2023,https://cloud.google.com/blog/topics/threat-intelligence/3cx-software-supply-chain-compromise
+nvd_cve202144228,public report/reference,Log4j Security Vulnerabilities,2021,https://logging.apache.org/log4j/2.x/security.html
+nx2025s1ngularity,public report/reference,"S1ngularity — What Happened, How We Responded, What We Learned",2025,https://nx.dev/blog/s1ngularity-postmortem
+okta2023har,public report/reference,How Okta Was Compromised via a Support Ticket HAR File,2023,https://sec.okta.com/harfiles
+okta2023harreplay,public report/reference,Okta Support System Incident: HAR File Token Replay,2023,https://www.okta.com/blog/2023/11/unauthorized-access-to-oktas-support-case-management-system/
+pwn2own2023tesla,public report/reference,Pwn2Own Vancouver 2023: Tesla Model~3 Gateway Exploit,2023,https://www.zerodayinitiative.com/blog/2023/3/23/pwn2own-vancouver-2023-schedule
+pytorch2022torchtriton,public report/reference,"Compromised PyTorch-nightly Dependency Chain Between December 25th and 30th, 2022",2022,https://pytorch.org/blog/compromised-nightly-dependency/
+salesloft2024drift,public report/reference,Widespread Data Theft Campaign via Compromised Salesloft Drift OAuth Tokens (UNC6395),2025,https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift
+sansec2024polyfill,public report/reference,Polyfill Supply Chain Attack Hits 100K+ Sites,2024,https://sansec.io/research/polyfill-supply-chain-attack
+sonatype2024jenkins,public report/reference,Security Advisory 2024-01-24: Arbitrary File Read via CLI (CVE-2024-23897),2024,https://www.jenkins.io/security/advisory/2024-01-24/
+src_3cx_official,public report/reference,Security Update Thursday 20 April 2023 – Initial Intrusion Vector Found,2023,https://www.3cx.com/blog/news/mandiant-security-update2/
+src_able_eset,public report/reference,Operation StealthyTrident: corporate software under attack,2020,https://www.welivesecurity.com/2020/12/10/luckymouse-ta428-compromise-able-desktop/
+src_appsync_aws,public report/reference,Reported AWS AppSync Issue (AWS-2022-009),2022,https://aws.amazon.com/security/security-bulletins/AWS-2022-009/
+src_asus_kaspersky,public report/reference,Operation ShadowHammer,2019,https://securelist.com/operation-shadowhammer/89992/
+src_aws_dynamodb,public report/reference,Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia (US-EAST-1) Region,2025,https://aws.amazon.com/message/101925/
+src_blackbyte_talos,public report/reference,BlackByte blends tried-and-true tradecraft with newly disclosed vulnerabilities to support ongoing attacks,2024,https://blog.talosintelligence.com/blackbyte-blends-tried-and-true-tradecraft-with-newly-disclosed-vulnerabilities-to-support-ongoing-attacks/
+src_bybit_fbi,public report/reference,North Korea Responsible for $1.5 Billion Bybit Hack,2025,https://www.ic3.gov/PSA/2025/PSA250226
+src_capitalone_doj,public report/reference,Former Seattle Tech Worker Charged with Data Theft Involving Capital One,2019,https://www.justice.gov/usao-wdwa/pr/former-seattle-tech-worker-charged-data-theft-involving-capital-one
+src_ccleaner_avast,public report/reference,Update to the CCleaner 5.33.6162 Security Incident,2017,https://blog.avast.com/update-to-the-ccleaner-5.33.6162-security-incident
+src_circleci_official,public report/reference,"Incident Report for January 4, 2023 Security Incident",2023,https://circleci.com/blog/jan-4-2023-incident-report/
+src_cloudflare_thanksgiving,public report/reference,Thanksgiving 2023 Security Incident,2024,https://blog.cloudflare.com/thanksgiving-2023-security-incident/
+src_codecov_official,public report/reference,Bash Uploader Security Incident: Post-Mortem,2021,https://about.codecov.io/security-update/
+src_colonial_cisa,public report/reference,DarkSide Ransomware: Best Practices for Preventing Business Disruption from Ransomware Attacks,2021,https://www.cisa.gov/news-events/alerts/2021/05/11/darkside-ransomware-best-practices-preventing-business-disruption
+src_cyberhaven_csa,public report/reference,Ongoing Campaign Targeting Chrome Browser Extensions,2024,https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2024-147/
+src_dropbox_phishing,public report/reference,How we handled a recent phishing incident that targeted Dropbox,2022,https://dropbox.tech/security/a-recent-phishing-campaign-targeting-dropbox
+src_dropbox_ssrf,public report/reference,Defending against SSRF attacks,2021,https://dropbox.tech/security/bug-bounty-program-ssrf-attack
+src_dropboxsign_official,public report/reference,A recent security incident involving Dropbox Sign,2024,https://sign.dropbox.com/blog/a-recent-security-incident-involving-dropbox-sign
+src_elmedia_eset,public report/reference,OSX/Proton spreading through supply-chain attack,2017,https://www.welivesecurity.com/2017/10/20/osx-proton-supply-chain-attack-elmedia/
+src_eslint_official,public report/reference,"Postmortem for Malicious Packages Published on July 12th, 2018",2018,https://eslint.org/blog/2018/07/postmortem-for-malicious-package-publishes/
+src_firefox_mozilla,public report/reference,Mozilla Foundation Security Advisory 2019-25,2019,https://www.mozilla.org/en-US/security/advisories/mfsa2019-25/
+src_github_oauth,public report/reference,Security alert: stolen OAuth user tokens,2022,https://github.blog/news-insights/company-news/security-alert-stolen-oauth-user-tokens/
+src_lastpass_official,public report/reference,Notice of Recent Security Incident,2022,https://blog.lastpass.com/posts/notice-of-recent-security-incident
+src_ledger_official,public report/reference,Security Incident Report,2023,https://www.ledger.com/blog/security-incident-report
+src_magicweb_microsoft,public report/reference,MagicWeb: NOBELIUM's post-compromise trick to authenticate as anyone,2022,https://www.microsoft.com/en-us/security/blog/2022/08/24/magicweb-nobeliums-post-compromise-trick-to-authenticate-as-anyone/
+src_mailchimp_official,public report/reference,Information About a Recent Security Incident,2023,https://mailchimp.com/newsroom/january-2023-security-incident/
+src_midnight_microsoft,public report/reference,Midnight Blizzard: Guidance for responders on nation-state attack,2024,https://www.microsoft.com/en-us/security/blog/2024/01/25/midnight-blizzard-guidance-for-responders-on-nation-state-attack/
+src_netsarang_cccs,public report/reference,Software Compromised with Backdoor Trojan (AV17-009),2017,https://www.cyber.gc.ca/en/alerts-advisories/software-compromised-backdoor-trojan-0
+src_nodejs_official,public report/reference,July 7th 2022 Security Releases,2022,https://nodejs.org/en/blog/vulnerability/july-2022-security-releases
+src_notpetya_cisa,public report/reference,Petya Ransomware,2017,https://www.cisa.gov/news-events/alerts/2017/07/01/petya-ransomware
+src_nox_eset,public report/reference,Operation NightScout: Supply-chain attack targets online gaming in Asia,2021,https://www.welivesecurity.com/2021/02/01/operation-nightscout-supply-chain-attack-online-gaming-asia/
+src_nx_official,public report/reference,S1ngularity postmortem,2025,https://nx.dev/blog/s1ngularity-postmortem
+src_okta_har,public report/reference,Root Cause Analysis: October 2023 Support System Security Incident,2023,https://sec.okta.com/harfiles
+src_okta_lapsus,public report/reference,Official Okta Statement on LAPSUS$ Claims,2022,https://sec.okta.com/articles/2022/03/official-okta-statement-lapsus-claims/
+src_polyfill_cloudflare,public report/reference,Automatically replacing polyfill.io links with Cloudflare's mirror for a safer Internet,2024,https://blog.cloudflare.com/automatically-replacing-polyfill-io-links-with-cloudflares-mirror-for-a-safer-internet/
+src_pytorch_official,public report/reference,"Compromised PyTorch-nightly dependency chain between December 25th and December 30th, 2022",2022,https://pytorch.org/blog/compromised-nightly-dependency/
+src_salesloft_official,public report/reference,Summary of the Mandiant Investigation of Drift Applications,2026,https://trust.salesloft.com/
+src_shaihulud_cisa,public report/reference,Widespread Supply Chain Compromise Impacting npm Ecosystem,2025,https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem
+src_signsight_eset,public report/reference,Operation SignSight: Supply-chain attack against a certification authority in Southeast Asia,2020,https://www.welivesecurity.com/2020/12/17/operation-signsight-supply-chain-attack-southeast-asia/
+src_slack_official,public report/reference,Slack Security Update,2022,https://slack.com/blog/news/slack-security-update
+src_snowflake_google,public report/reference,UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion,2024,https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion
+src_solarwinds_cisa,public report/reference,"Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations (AA20-352A)",2020,https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a
+src_supernova_cisa,public report/reference,CISA Identifies SUPERNOVA Malware During Incident Response (AR21-112A),2021,https://www.cisa.gov/news-events/analysis-reports/ar21-112a
+src_toneshell_unit42,public report/reference,Stately Taurus Attacks the Philippines as ToneShell Backdoor Ups the Ante,2024,https://unit42.paloaltonetworks.com/stately-taurus-attacks-philippines/
+src_twilio_official,public report/reference,August 2022 Social Engineering Attack,2022,https://www.twilio.com/blog/august-2022-social-engineering-attack
+src_uber_sec,public report/reference,Security Incident Update (Form 8-K Exhibit 99.1),2022,https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm
+src_ultralytics_official,public report/reference,Security incident: compromised PyPI package release,2024,https://github.com/ultralytics/ultralytics/issues/18027
+src_wizvera_kisa,public report/reference,WIZVERA VeraPort Security Update Advisory,2020,https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&categoryCode=&menuNo=205020&nttId=35794&pageIndex=1&searchCnd=&searchWrd=
+stepsecurity2024ultralytics,public report/reference,Supply Chain Attack on Ultralytics: GitHub Actions Cache Poisoning via \textttpull_request_target,2024,https://www.stepsecurity.io/blog/ultralytics-supply-chain-attack
+talos2017notpetya,public report/reference,The MeDoc Connection (NotPetya Supply-Chain Attack Analysis),2017,https://blog.talosintelligence.com/the-medoc-connection/
+ultralytics2024supplychain,public report/reference,Security Advisory: Compromised PyPI Releases 8.3.41 and 8.3.42,2024,https://github.com/ultralytics/ultralytics/security/advisories

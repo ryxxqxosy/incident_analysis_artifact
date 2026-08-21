@@ -1,0 +1,76 @@
+incident_id,incident,year,cve,tb_count,propagation,identity,spatial,temporal,interpretation,source_class,paper_source_key
+1,SolarWinds / SUNBURST,2020,,4,1,1,1,1,1,public report,src_solarwinds_cisa
+2,Kaseya VSA,2021,CVE-2021-30116,1,0,0,0,0,1,CVE/NVD,
+3,NotPetya / M.E.Doc,2017,,1,0,1,0,0,1,public report,src_notpetya_cisa
+4,XZ Utils Backdoor,2024,CVE-2024-3094,2,1,0,0,0,1,CVE/NVD,
+5,Polyfill.io,2024,,1,0,1,0,1,1,public report,src_polyfill_cloudflare
+6,3CX Desktop App,2023,,3,1,1,0,1,1,public report,src_3cx_official
+7,Ledger Connect Kit,2023,,3,1,1,0,1,1,public report,src_ledger_official
+8,CCleaner 5.33 Supply-Chain,2017,,1,0,0,0,0,1,public report,src_ccleaner_avast
+9,MagicWeb ADFS DLL,2022,,1,0,1,0,0,0,public report,src_magicweb_microsoft
+10,Codecov Bash Uploader,2021,,2,1,1,0,1,1,public report,src_codecov_official
+11,tj-actions/changed-files,2025,CVE-2025-30066,1,0,0,0,1,1,CVE/NVD,
+12,Shai-Hulud npm Worm,2025,,2,1,1,0,0,1,public report,src_shaihulud_cisa
+13,Cyberhaven Chrome Extension,2024,,2,1,1,0,0,1,public report,src_cyberhaven_csa
+14,Okta / LAPSUS$ via Sitel,2022,,1,0,1,0,1,0,public report,src_okta_lapsus
+15,GitHub OAuth Token Theft,2022,,1,0,1,0,0,0,public report,src_github_oauth
+16,Snowflake Customer Instances,2024,,1,0,1,1,1,0,public report,src_snowflake_google
+17,Microsoft Midnight Blizzard,2024,,2,0,1,1,1,0,public report,src_midnight_microsoft
+18,Colonial Pipeline,2021,,1,0,1,0,0,0,public report,src_colonial_cisa
+19,ASUS ShadowHammer Live Update,2019,,1,0,0,0,0,1,public report,src_asus_kaspersky
+20,WIZVERA VeraPort / Lazarus,2020,,1,0,1,0,0,1,public report,src_wizvera_kisa
+21,NetSarang ShadowPad,2017,,1,0,0,0,0,1,public report,src_netsarang_cccs
+22,Okta Support System HAR Leak,2023,,2,0,1,1,1,0,public report,src_okta_har
+23,Able Desktop / StealthyTrident,2020,,1,0,0,0,0,1,public report,src_able_eset
+24,NoxPlayer / NightScout,2021,,1,0,0,1,0,1,public report,src_nox_eset
+25,Operation SignSight / VGCA,2020,,1,0,0,0,0,1,public report,src_signsight_eset
+26,Log4Shell,2021,CVE-2021-44228,2,0,0,1,0,1,CVE/NVD,
+27,Capital One SSRF,2019,,2,0,1,1,1,1,public report,src_capitalone_doj
+28,Elmedia / OSX Proton,2017,,1,0,1,0,0,1,public report,src_elmedia_eset
+29,Docker Symlink TOCTOU,2018,CVE-2018-15664,1,0,0,1,1,0,CVE/NVD,
+30,Tomcat JSP TOCTOU,2024,CVE-2024-50379,1,0,0,0,1,0,CVE/NVD,
+31,Tesla Model 3 Gateway,2023,CVE-2023-32156,1,0,1,1,1,1,CVE/NVD,
+32,WordPress DNS Rebinding,2022,CVE-2022-3590,1,0,0,1,1,0,CVE/NVD,
+33,AWS DynamoDB DNS Race,2025,,1,0,0,0,1,0,public report,src_aws_dynamodb
+34,Twilio Credential Phishing,2022,,1,0,1,0,0,0,public report,src_twilio_official
+35,Quick Heal AV Symlink,2022,CVE-2022-31466,1,0,0,1,1,0,CVE/NVD,
+36,Node.js DLL Hijacking,2022,,1,0,0,1,0,1,public report,src_nodejs_official
+37,Windows RDP DLL Hijacking,2023,CVE-2023-24905,1,0,0,1,0,1,CVE/NVD,
+38,ToneShell DLL Side-loading,2023,,1,0,0,1,0,1,public report,src_toneshell_unit42
+39,Salesloft Drift Credential Leak,2025,,1,0,1,1,1,0,public report,src_salesloft_official
+40,AWS AppSync Confused Deputy,2022,,1,0,1,1,0,0,public report,src_appsync_aws
+41,Uber MFA-Fatigue Compromise,2022,,1,0,1,0,0,0,public report,src_uber_sec
+42,Bybit Safe Wallet,2025,,2,1,0,0,0,1,public report,src_bybit_fbi
+43,LastPass Session Impersonation,2022,,1,0,1,0,1,0,public report,src_lastpass_official
+44,Trojan Source Bidi,2021,CVE-2021-42574; CVE-2021-42694,1,0,0,0,0,1,CVE/NVD,
+45,Google Camera Intent Bypass,2019,CVE-2019-2234,1,0,0,1,0,0,CVE/NVD,
+46,Cloudflare Stale-Credential,2023,,1,0,1,0,1,0,public report,src_cloudflare_thanksgiving
+47,Dropbox Sign Token Compromise,2024,,1,0,1,0,1,0,public report,src_dropboxsign_official
+48,Dropbox GitHub Phishing,2022,,1,0,1,0,0,0,public report,src_dropbox_phishing
+49,Migraine macOS SIP,2023,CVE-2023-32369,1,0,0,1,0,1,CVE/NVD,
+50,Slack Stolen GitHub Tokens,2022,,1,0,1,0,1,0,public report,src_slack_official
+51,CircleCI SSO Token,2023,,2,0,1,1,1,0,public report,src_circleci_official
+52,Mailchimp Support-Tool Compromise,2023,,1,0,1,0,0,0,public report,src_mailchimp_official
+53,Dropbox SSRF Parser Differential,2021,,1,0,0,1,0,1,public report,src_dropbox_ssrf
+54,GitLab Gitea DNS Rebinding,2021,CVE-2021-39867,1,0,0,1,1,0,CVE/NVD,
+55,GitLab FogBugz DNS Rebinding,2021,CVE-2021-39894,1,0,0,1,1,0,CVE/NVD,
+56,McAfee ENSL Scanning TOCTOU,2018,CVE-2018-6693,1,0,0,1,1,0,CVE/NVD,
+57,Firefox Maintenance TOCTOU,2019,,1,0,0,1,1,0,public report,src_firefox_mozilla
+58,Ubuntu Apport PID-Reuse,2020,CVE-2020-15702,1,0,1,0,1,0,CVE/NVD,
+59,madCodeHook Junction TOCTOU,2020,CVE-2020-14418,1,0,0,1,1,0,CVE/NVD,
+60,McAfee ENS Linux TOCTOU,2021,CVE-2021-23892,1,0,0,1,1,0,CVE/NVD,
+61,Acer Quick Access DLL Hijacking,2019,CVE-2019-18670,1,0,0,1,0,1,CVE/NVD,
+62,Android SystemUI PendingIntent,2020,CVE-2020-0114,1,0,1,0,0,1,CVE/NVD,
+63,Samsung Bixby Vision PendingIntent,2022,CVE-2022-23434,1,0,1,0,0,1,CVE/NVD,
+64,Samsung Bixby Routines PendingIntent,2022,CVE-2022-22286,1,0,1,0,0,1,CVE/NVD,
+65,Citrix Bleed Session Hijacking,2023,CVE-2023-4966,1,0,1,0,1,0,CVE/NVD,
+66,CISA SUPERNOVA / Pulse Secure,2021,,1,0,1,0,0,0,public report,src_supernova_cisa
+67,BlackByte VPN Valid Credentials,2024,,1,0,1,0,0,0,public report,src_blackbyte_talos
+68,reviewdog/action-setup,2025,CVE-2025-30154,2,1,1,0,1,1,CVE/NVD,
+69,ESLint-scope npm Compromise,2018,,2,1,1,0,0,1,public report,src_eslint_official
+70,ua-parser-js npm Compromise,2021,CVE-2021-4229,1,0,0,0,0,1,CVE/NVD,
+71,eslint-config-prettier Compromise,2025,CVE-2025-54313,1,0,0,0,0,1,CVE/NVD,
+72,Jenkins CLI File Read,2024,CVE-2024-23897,1,0,0,1,0,1,CVE/NVD,
+73,PyTorch torchtriton,2022,,1,0,1,1,0,1,public report,src_pytorch_official
+74,Ultralytics PyPI Poisoning,2024,,2,1,1,0,1,1,public report,src_ultralytics_official
+75,Nx s1ngularity,2025,,2,1,1,0,1,1,public report,src_nx_official
